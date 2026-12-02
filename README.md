@@ -44,7 +44,7 @@ Building a multi-tenant AI orchestration platform for content planning, generati
 
 | Project | Role and contribution | Stack |
 | --- | --- | --- |
-| [UmbyHomes](https://umbyhomes.com/) | Full-stack engineer and UI designer; built the public site, hostel dashboard, resident booking sites and platform console, plus core multi-tenant booking, payment and administration APIs | Next.js, TypeScript, Node.js, Express, PostgreSQL, Paystack |
+| [UmbyHomes](https://umbyhomes.com/) (Umbrelabs) | Full-stack engineer and UI designer; built the public site, hostel dashboard, resident booking sites and platform console, plus core multi-tenant booking, payment and administration APIs for Umbrelabs | Next.js, TypeScript, Node.js, Express, PostgreSQL, Paystack |
 | [Boafo Accessibility](https://www.npmjs.com/package/boafo-accessibility-widget) | Technical lead; speech, translation, summarisation, contrast, and interface adaptation across 100+ websites | React, Node.js, Chrome APIs, AI integrations |
 | [CampSafe](https://github.com/elvisowusu/campusSecurity_StudentApp) | Researcher and full-stack engineer; paired safety apps with location-based anomaly detection | Flutter, Python, scikit-learn, Firebase |
 | [Hostella](https://hostellapp.com/) | Project lead; connected student, administrator, and super-administrator accommodation platforms | Next.js, TypeScript, Jest |
